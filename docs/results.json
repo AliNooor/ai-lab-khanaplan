@@ -1,0 +1,21 @@
+{
+  "profiles": 100,
+  "possible_weeks": 56,
+  "ilp_rules_passed_pct": 100.0,
+  "greedy_rules_passed_pct": 73.2,
+  "plain_greedy_rules_passed_pct": 0.0,
+  "compared_on": 41,
+  "ilp_cheaper_pct_mean": 5.4,
+  "ilp_cheaper_pct_max": 18.4,
+  "dishes_min": 12,
+  "dishes_mean": 12.1,
+  "seconds_mean": 0.73,
+  "seconds_max": 5.22,
+  "cbc_answers": "56/56",
+  "cbc_same_cost": "56/56",
+  "no_plan": 44,
+  "lowest_budget_right_pct": 100.0,
+  "protein_fix_offered": "17/18",
+  "protein_fix_right_pct": 100.0,
+  "planted_rules_named": "20/20"
+}

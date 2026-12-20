@@ -1,0 +1,9 @@
+.venv
+.git
+.github
+tests
+docs
+mobile
+scripts
+supabase
+*.tmp

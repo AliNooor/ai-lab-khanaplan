@@ -1,0 +1,101 @@
+goal,diet,kcal,protein,budget,ilp_found,ilp_pass,ilp_cost,ilp_dishes,ilp_seconds,cbc_cost,greedy_pass,greedy_cost,greedy_dishes,greedy_broke,plain_pass,why,highest_protein_right,lowest_budget_right
+maintain,any,1460,57,1900.0,True,True,1092.6,12.0,0.49,1092.6,True,1277.88,12,,False,,,
+gain,any,3130,116,2850.0,True,True,2199.37,12.0,1.46,2199.37,True,2494.92,12,,False,,,
+lose,any,1430,86,2850.0,False,,,,,,False,2319.06,12,"calories, protein",False,protein,True,
+maintain,any,2260,66,2500.0,True,True,1412.17,12.0,0.79,1412.17,True,1412.17,12,,False,,,
+lose,any,1620,95,3250.0,False,,,,,,False,2864.44,12,"calories, protein",False,protein,True,
+lose,veg,1200,59,2450.0,False,,,,,,False,868.71,12,"calories, protein",False,food choices,,
+maintain,any,1210,44,1000.0,True,True,836.61,12.0,2.86,836.61,True,905.78,12,,False,,,
+maintain,any,1820,59,3650.0,True,True,1167.18,12.0,0.57,1167.18,True,1183.96,12,,False,,,
+lose,veg,1980,70,1550.0,True,True,1334.02,12.0,0.27,1334.02,False,1381.89,12,protein,False,,,
+maintain,any,1530,54,1000.0,False,,,,,,False,1243.24,12,budget,False,budget,,True
+lose,any,2550,91,2700.0,True,True,1730.41,12.0,0.92,1730.41,True,1816.37,12,,False,,,
+lose,any,1750,78,1800.0,True,True,1719.28,12.0,0.67,1719.28,False,2480.93,12,budget,False,,,
+maintain,veg,2610,69,1850.0,True,True,1653.09,12.0,0.32,1653.09,True,1659.09,12,,False,,,
+lose,any,1200,69,2750.0,False,,,,,,False,2026.79,12,"calories, protein",False,protein,True,
+lose,veg,1780,83,3900.0,False,,,,,,False,1368.45,12,"calories, protein",False,food choices,,
+lose,any,1430,67,1500.0,False,,,,,,False,1674.03,12,"protein, budget",False,budget,,True
+gain,any,2680,107,1500.0,False,,,,,,False,2868.01,12,budget,False,budget,,True
+gain,any,2470,115,2250.0,False,,,,,,False,2966.93,12,budget,False,budget,,True
+gain,any,2570,99,1050.0,False,,,,,,False,2035.19,12,budget,False,budget,,True
+lose,veg,1510,89,3200.0,False,,,,,,False,1209.2,12,"calories, protein",False,protein,,
+maintain,any,1650,49,3450.0,True,True,1037.5,12.0,0.59,1037.5,True,1039.24,12,,False,,,
+maintain,any,2940,82,3500.0,True,True,1895.77,12.0,0.66,1895.77,True,1904.16,12,,False,,,
+gain,any,1800,88,2850.0,True,True,2261.8,12.0,0.22,2261.8,False,2352.69,12,"calories, protein",False,,,
+lose,any,1200,64,2350.0,False,,,,,,False,1836.25,12,"calories, protein",False,protein,True,
+lose,any,1680,77,3450.0,True,True,1655.4,12.0,0.27,1655.4,True,1730.06,12,,False,,,
+maintain,any,1410,41,4000.0,True,True,900.94,12.0,0.72,900.94,True,900.94,12,,False,,,
+gain,any,2960,113,4000.0,True,True,2182.14,12.0,0.45,2182.14,True,2455.93,12,,False,,,
+lose,any,1820,74,2400.0,True,True,1447.12,12.0,0.49,1447.12,True,1718.45,12,,False,,,
+lose,any,1610,100,3650.0,False,,,,,,False,2608.58,12,"calories, protein",False,protein,True,
+lose,any,2020,82,1000.0,False,,,,,,False,1870.93,12,budget,False,budget,,True
+gain,any,2540,90,2750.0,True,True,1711.1,12.0,0.47,1711.1,True,1806.43,12,,False,,,
+lose,any,1200,63,1350.0,False,,,,,,False,1864.98,12,"calories, protein, budget",False,protein,True,
+gain,any,2750,111,1250.0,False,,,,,,False,2507.78,12,budget,False,budget,,True
+maintain,any,2830,76,1000.0,False,,,,,,False,1782.19,12,budget,False,budget,,True
+lose,any,2010,93,2000.0,False,,,,,,False,2470.53,12,"calories, budget",False,budget,,True
+maintain,any,2220,60,1850.0,True,True,1403.78,12.0,2.47,1403.78,True,1412.88,12,,False,,,
+lose,any,1200,59,1600.0,True,True,1486.78,13.0,0.24,1486.78,False,1680.88,12,"calories, protein, budget",False,,,
+maintain,veg,1960,75,2750.0,True,True,1426.98,12.0,0.17,1426.98,False,1464.54,12,"calories, protein",False,,,
+maintain,any,1960,60,2800.0,True,True,1261.93,12.0,0.71,1261.93,True,1280.09,12,,False,,,
+maintain,any,1970,57,2150.0,True,True,1257.09,12.0,0.92,1257.09,True,1261.93,12,,False,,,
+gain,any,3000,106,2100.0,True,True,1994.51,12.0,5.22,1994.51,True,1995.65,12,,False,,,
+lose,any,2690,94,2700.0,True,True,1753.05,12.0,0.61,1753.05,True,1849.93,12,,False,,,
+gain,veg,1660,85,3000.0,False,,,,,,False,1218.97,12,"calories, protein",False,food choices,,
+maintain,any,2400,64,2350.0,True,True,1522.7,12.0,0.9,1522.7,True,1527.59,12,,False,,,
+maintain,any,2740,71,3450.0,True,True,1759.93,12.0,0.7,1759.93,True,1773.8,12,,False,,,
+lose,any,1500,77,3300.0,True,True,2310.73,12.0,0.2,2310.73,False,2310.73,12,calories,False,,,
+maintain,any,2210,59,3200.0,True,True,1392.32,12.0,0.62,1392.32,True,1396.1,12,,False,,,
+gain,veg,3040,97,3150.0,True,True,1931.79,12.0,0.28,1931.79,True,1944.17,12,,False,,,
+lose,any,1500,86,1100.0,False,,,,,,False,2880.62,12,"calories, protein, budget",False,protein,True,
+gain,any,1740,90,2600.0,False,,,,,,False,2705.58,12,"calories, protein, budget",False,budget,,True
+maintain,egg,1890,72,2450.0,True,True,1319.66,12.0,0.25,1319.66,False,1468.78,12,protein,False,,,
+maintain,any,2050,72,1150.0,False,,,,,,False,1355.6,12,budget,False,budget,,True
+lose,any,1580,74,1450.0,False,,,,,,False,1963.31,12,budget,False,budget,,True
+lose,any,1200,78,2750.0,False,,,,,,False,2083.82,12,"calories, protein",False,protein,True,
+maintain,any,2490,66,2250.0,True,True,1542.07,12.0,1.16,1542.07,True,1558.85,12,,False,,,
+gain,any,1380,60,3350.0,True,True,1328.02,12.0,0.34,1328.02,True,1467.1,12,,False,,,
+maintain,any,1660,58,3050.0,True,True,1079.45,12.0,0.52,1079.45,True,1109.91,12,,False,,,
+lose,any,1700,77,1450.0,False,,,,,,False,1709.31,12,budget,False,budget,,True
+maintain,any,2900,87,3550.0,True,True,1810.27,12.0,0.89,1810.27,True,1810.27,12,,False,,,
+gain,any,2250,85,3000.0,True,True,1563.24,12.0,0.54,1563.24,True,1839.5,12,,False,,,
+lose,any,1200,55,2000.0,True,True,1213.91,12.0,0.21,1213.91,False,1424.77,12,calories,False,,,
+lose,any,1580,82,1450.0,False,,,,,,False,2595.56,12,"calories, protein, budget",False,protein,True,
+lose,veg,1990,90,3350.0,False,,,,,,False,1432.09,12,"calories, protein",False,food choices,,
+maintain,veg,1970,59,1100.0,False,,,,,,False,1282.26,12,budget,False,budget,,True
+maintain,any,1790,49,2300.0,True,True,1141.5,12.0,0.57,1141.5,True,1141.5,12,,False,,,
+gain,any,1320,49,2800.0,True,True,955.8,13.0,0.43,955.8,True,1067.13,12,,False,,,
+gain,any,2220,104,2900.0,True,True,2429.48,12.0,0.38,2429.48,True,2723.6,12,,False,,,
+lose,any,1500,88,1500.0,False,,,,,,False,2793.15,12,"calories, protein, budget",False,protein,True,
+lose,any,1260,68,1350.0,False,,,,,,False,1805.94,12,"calories, protein, budget",False,protein,True,
+maintain,any,2070,58,2450.0,True,True,1294.61,12.0,0.68,1294.61,True,1298.17,12,,False,,,
+maintain,any,1770,69,1700.0,True,True,1303.73,12.0,0.87,1303.73,True,1560.35,12,,False,,,
+maintain,any,1360,52,2900.0,True,True,1002.24,12.0,0.42,1002.24,True,1228.51,12,,False,,,
+maintain,any,2360,75,1150.0,False,,,,,,False,1528.48,12,budget,False,budget,,True
+gain,veg,1740,87,2050.0,False,,,,,,False,1316.88,12,"calories, protein",False,food choices,,
+lose,any,1920,95,3100.0,True,True,2443.35,12.0,0.21,2443.35,False,2578.67,12,"calories, protein",False,,,
+lose,any,1500,86,2500.0,False,,,,,,False,2511.6,12,"calories, protein, budget",False,protein,True,
+gain,any,2180,91,1050.0,False,,,,,,False,2215.86,12,budget,False,budget,,True
+lose,any,1510,70,2300.0,True,True,1627.35,12.0,0.31,1627.35,True,1706.67,12,,False,,,
+maintain,any,1470,52,2650.0,True,True,960.16,12.0,0.78,960.16,True,1080.89,12,,False,,,
+gain,any,2260,91,3950.0,True,True,1712.0,12.0,0.49,1712.0,True,1990.78,12,,False,,,
+lose,any,2010,91,1000.0,False,,,,,,False,2470.53,12,"calories, budget",False,budget,,True
+gain,any,2370,95,1900.0,True,True,1825.73,12.0,3.66,1825.73,False,2448.11,12,budget,False,,,
+gain,any,1810,101,3500.0,False,,,,,,False,2991.14,12,"calories, protein",False,protein,True,
+lose,any,1200,60,3950.0,True,True,1569.45,12.0,0.2,1569.45,False,1734.4,12,calories,False,,,
+gain,any,2580,88,1250.0,False,,,,,,False,1722.13,12,budget,False,budget,,True
+lose,any,1200,80,1250.0,False,,,,,,False,2083.82,12,"calories, protein, budget",False,protein,True,
+gain,egg,2390,90,2200.0,True,True,1685.27,13.0,0.23,1685.27,False,2041.37,12,"calories, protein",False,,,
+maintain,veg,2570,72,3200.0,True,True,1636.31,12.0,0.37,1636.31,True,1644.7,12,,False,,,
+lose,any,1590,93,2650.0,False,,,,,,False,2662.08,12,"calories, protein, budget",False,protein,True,
+gain,veg,2550,91,2300.0,True,True,1730.41,12.0,0.19,1730.41,False,1769.0,12,protein,False,,,
+gain,egg,3090,114,3050.0,True,True,2109.57,12.0,0.22,2109.57,False,2292.56,12,protein,False,,,
+gain,egg,2640,94,2000.0,True,True,1751.89,12.0,0.31,1751.89,True,1919.43,12,,False,,,
+maintain,any,2290,79,3150.0,True,True,1485.29,12.0,0.57,1485.29,True,1518.79,12,,False,,,
+gain,any,2760,104,1000.0,False,,,,,,False,2167.46,12,budget,False,budget,,True
+lose,any,1260,80,3500.0,False,,,,,,False,1953.12,12,"calories, protein",False,protein,True,
+lose,any,1200,73,3900.0,False,,,,,,False,2019.09,12,"calories, protein",False,protein,True,
+maintain,egg,2300,79,1200.0,False,,,,,,False,1518.79,12,budget,False,budget,,True
+lose,egg,2060,82,2700.0,True,True,1521.9,12.0,0.15,1521.9,False,1624.18,12,"calories, protein",False,,,
+gain,any,2910,88,1100.0,False,,,,,,False,1905.48,12,budget,False,budget,,True
+maintain,any,1780,65,2950.0,True,True,1232.71,12.0,0.48,1232.71,True,1369.37,12,,False,,,

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.vercel/
+.env*
+node_modules/
+mobile/www/
+mobile/android/
+*.tmp

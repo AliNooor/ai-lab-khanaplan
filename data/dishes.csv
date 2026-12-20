@@ -1,0 +1,31 @@
+id,name,side,slots,serve_with,diet
+anda_paratha,Anda paratha,chai,breakfast,none,egg
+aloo_paratha,Aloo paratha,chai,breakfast,none,veg
+halwa_puri,Halwa puri,chanay,breakfast,none,veg
+omelette,Omelette,chai,breakfast,roti,egg
+daliya,Meetha daliya,doodh,breakfast,none,veg
+chanay_nashta,Lahori chanay,,breakfast,roti,veg
+besan_puda,Besan ka puda,dahi,breakfast,none,veg
+aloo_puri,Aloo puri,,breakfast,none,veg
+khagina,Khagina,chai,breakfast,roti,egg
+daal_chawal,Daal chawal,,lunch|dinner,chawal,veg
+chana_daal,Chanay ki daal,,lunch|dinner,roti,veg
+aloo_gobhi,Aloo gobhi,,lunch|dinner,roti,veg
+bhindi_masala,Bhindi masala,,lunch|dinner,roti,veg
+laal_lobia_chawal,Laal lobia chawal,,lunch|dinner,chawal,veg
+karhi_pakora,Karhi pakora,chawal,lunch|dinner,chawal,veg
+mix_sabzi,Mix sabzi,,lunch|dinner,roti,veg
+lobia_salan,Safaid lobia,,lunch|dinner,roti,veg
+chicken_karahi,Chicken karahi,,lunch|dinner,roti,meat
+chicken_pulao,Chicken pulao,dahi,lunch|dinner,chawal,meat
+keema_matar,Chicken keema matar,,lunch|dinner,roti,meat
+daal_mash_fry,Daal mash,,lunch|dinner,roti,veg
+shami_kabab,Shami kabab,dahi,lunch|dinner,roti,meat
+machli_salan,Machli ka salan,chawal,lunch|dinner,chawal,meat
+aloo_palak,Aloo palak,,lunch|dinner,roti,veg
+chicken_biryani,Chicken biryani,,lunch|dinner,chawal,meat
+aloo_matar,Aloo matar,,lunch|dinner,roti,veg
+beef_nihari,Beef nihari,,lunch|dinner,roti,meat
+aloo_gosht,Aloo gosht,,lunch|dinner,roti,meat
+anda_salan,Anday ka salan,chawal,lunch|dinner,chawal,egg
+baingan_bharta,Baingan ka bharta,,lunch|dinner,roti,veg

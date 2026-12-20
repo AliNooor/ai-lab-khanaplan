@@ -1,0 +1,37 @@
+id,fdc_id,usda_name,edible_share,kcal,protein,fat,carbs
+atta,168893,"Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)",1,340.0,13.21,2.5,71.97
+chawal,169756,"Rice, white, long-grain, regular, raw, unenriched",1,365.0,7.13,0.66,79.95
+daal_masoor,174284,"Lentils, pink or red, raw",1,358.0,23.91,2.17,63.1
+daal_mash,174259,"Mungo beans, mature seeds, raw",1,341.0,25.21,1.64,58.99
+daal_chana,173756,"Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",1,378.0,20.47,6.04,62.95
+anday,171287,"Egg, whole, raw, fresh",0.88,143.0,12.56,9.51,0.72
+doodh,172217,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",1,61.0,3.15,3.27,4.78
+dahi,171284,"Yogurt, plain, whole milk",1,61.0,3.47,3.25,4.66
+chicken,171052,"Chicken, broilers or fryers, meat only, raw",0.68,119.0,21.39,3.08,0.0
+chicken_keema,171116,"Chicken, ground, raw",1,143.0,17.44,8.1,0.04
+beef,168668,"Beef, chuck, arm pot roast, separable lean and fat, trimmed to 1/8"" fat, choice, raw",0.75,249.0,19.14,18.57,0.0
+aloo,170026,"Potatoes, flesh and skin, raw",0.9,77.0,2.05,0.09,17.49
+pyaz,170000,"Onions, raw",0.9,40.0,1.1,0.1,9.34
+tamatar,170457,"Tomatoes, red, ripe, raw, year round average",0.95,18.0,0.88,0.2,3.89
+lehsan,169230,"Garlic, raw",0.87,149.0,6.36,0.5,33.06
+oil,171411,"Oil, soybean, salad or cooking",1,884.0,0.0,100.0,0.0
+ghee,171314,"Butter, Clarified butter (ghee)",1,900.0,0.0,100.0,0.0
+cheeni,169655,"Sugars, granulated",1,387.0,0.0,0.0,99.98
+chai_patti,,Not eaten (strained out),1,0,0,0,0
+masala,170932,"Spices, pepper, red or cayenne",1,318.0,12.01,17.27,56.63
+palak,168462,"Spinach, raw",0.75,23.0,2.86,0.39,3.63
+gobhi,169986,"Cauliflower, raw",0.6,25.0,1.92,0.28,4.97
+bhindi,169260,"Okra, raw",0.88,33.0,1.93,0.19,7.45
+baingan,169228,"Eggplant, raw",0.85,25.0,0.98,0.18,5.88
+matar,170419,"Peas, green, raw",0.45,81.0,5.42,0.4,14.45
+gajar,170393,"Carrots, raw",0.85,41.0,0.93,0.24,9.58
+adrak,169231,"Ginger root, raw",0.9,80.0,1.82,0.75,17.77
+hari_mirch,170497,"Peppers, hot chili, green, raw",0.9,40.0,2.0,0.2,9.46
+besan,174288,Chickpea flour (besan),1,387.0,22.39,6.69,57.82
+chanay,173756,"Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",1,378.0,20.47,6.04,62.95
+daliya,170688,"Bulgur, dry",1,342.0,12.29,1.33,75.87
+maida,169761,"Wheat flour, white, all-purpose, unenriched",1,364.0,10.33,0.98,76.31
+suji,168933,"Semolina, unenriched",1,360.0,12.68,1.05,72.83
+laal_lobia,173744,"Beans, kidney, red, mature seeds, raw",1,337.0,22.53,1.06,61.29
+safaid_lobia,173758,"Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw",1,336.0,23.52,1.26,60.03
+machli,171952,"Fish, carp, raw",0.55,127.0,17.83,5.6,0.0

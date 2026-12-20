@@ -1,0 +1,37 @@
+id,name,market_price,pack_kg,adjust,source,source_detail,price_date
+atta,Atta,3356.21,20,1,PBS,Wheat Flour Bag 20 kg,2026-12-17
+chawal,Basmati chawal (tota),215.54,1,1,PBS,Rice Basmati Broken 1 kg,2026-12-17
+daal_masoor,Daal masoor,266.49,1,1,PBS,Pulse Masoor (Washed) 1 kg,2026-12-17
+daal_mash,Daal mash,476.65,1,1,PBS,Pulse Mash (Washed) 1 kg,2026-12-17
+daal_chana,Daal chana,301.63,1,1,PBS,Pulse Gram 1 kg,2026-12-17
+anday,Anday,322.46,0.66,1,PBS,Eggs Hen (Farm) 1 dozen (12 x 55 g),2026-12-17
+doodh,Doodh,221.11,1.03,1,PBS,Milk fresh 1 litre,2026-12-17
+dahi,Dahi,259.84,1,1,PBS,Curd loose 1 kg,2026-12-17
+chicken,Chicken (haddi wala),390.14,1,1.54,PBS,Live broiler 1 kg; divided by 0.65 dressing yield,2026-12-17
+chicken_keema,Chicken keema,390.14,1,2.26,PBS,Live broiler 1 kg; divided by 0.65 dressing yield and 0.68 bone-free share,2026-12-17
+beef,Beef (haddi wala),1286.22,1,1,PBS,Beef with Bone 1 kg,2026-12-17
+aloo,Aloo,61.07,1,1,PBS,Potatoes 1 kg,2026-12-17
+pyaz,Pyaz,104.37,1,1,PBS,Onions 1 kg,2026-12-17
+tamatar,Tamatar,84.65,1,1,PBS,Tomatoes 1 kg,2026-12-17
+lehsan,Lehsan,441.91,1,1,PBS,Garlic 1 kg,2026-12-17
+oil,Cooking oil,3159.53,4.6,1,PBS,Cooking Oil 5 litre tin (0.92 kg per litre),2026-12-17
+ghee,Banaspati ghee,630.78,1,1,PBS,Vegetable Ghee 1 kg pouch,2026-12-17
+cheeni,Cheeni,133.47,1,1,PBS,Sugar Refined 1 kg,2026-12-17
+chai_patti,Chai patti,465.35,0.19,1,PBS,Tea Lipton Yellow Label 190 g,2026-12-17
+masala,Masala (mirch haldi dhania),372.39,0.2,1,PBS,Chilies Powder National 200 g (used for all ground masala),2026-12-17
+palak,Palak,38,1,1.35,AMIS,Rawalpindi mandi rate x vegetable retail markup,2026-12-20
+gobhi,Phool gobhi,33,1,1.35,AMIS,Rawalpindi mandi rate x vegetable retail markup,2026-12-20
+bhindi,Bhindi,216,1,1.35,AMIS,Rawalpindi mandi rate x vegetable retail markup,2026-12-16
+baingan,Baingan,72,1,1.35,AMIS,Rawalpindi mandi rate x vegetable retail markup,2026-12-20
+matar,Matar (chilkay wale),127,1,1.35,AMIS,Rawalpindi mandi rate x vegetable retail markup,2026-12-20
+gajar,Gajar,61,1,1.35,AMIS,Rawalpindi mandi rate x vegetable retail markup,2026-12-20
+adrak,Adrak,298,1,1.35,AMIS,Rawalpindi mandi rate x vegetable retail markup,2026-12-20
+hari_mirch,Hari mirch,121,1,1.35,AMIS,Rawalpindi mandi rate x vegetable retail markup,2026-12-20
+besan,Besan,230,1,1.25,AMIS,Rawalpindi mandi rate x dry goods retail markup,2026-12-20
+chanay,Safaid chanay,240,1,1.25,AMIS,Rawalpindi mandi rate (bareek) x dry goods retail markup,2026-12-20
+daliya,Gandum ka daliya,151,1,1.25,AMIS,Rawalpindi wheat mandi rate x dry goods retail markup,2026-12-20
+maida,Maida,111,1,1.25,ESTIMATE,Wholesale 50 kg bag Mar 2026 x dry goods markup - check in your market,2026-03-01
+suji,Suji,111,1,1.25,ESTIMATE,Priced like maida - check in your market,2026-03-01
+laal_lobia,Laal lobia,350,1,1.25,ESTIMATE,Wholesale Aug 2026 x dry goods markup - check in your market,2026-08-05
+safaid_lobia,Safaid lobia,250,1,1.25,ESTIMATE,Wholesale Aug 2026 x dry goods markup - check in your market,2026-08-05
+machli,Rohu machli (sabut),812,1,1,ESTIMATE,Online seller freshfish.pk small rohu 1 kg - check in your market,2026-12-02

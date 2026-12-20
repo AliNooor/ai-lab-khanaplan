@@ -6,6 +6,8 @@ what would fix it.
 
 AI Lab course project, solo. Ali Noor Awan, B24S0790CS044.
 
+**Live site:** https://ai-lab-khanaplan.vercel.app
+
 **How this was made:** the code in this repository was written with an AI coding tool (Claude Code) from my
 proposal. The app itself does not call any AI service: the planning is done by our own Integer Linear Program.
 

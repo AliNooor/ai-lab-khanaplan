@@ -29,7 +29,7 @@ jobs:
       - name: App icon
         run: |
           mkdir -p assets && cp ../public/icons/icon-512.png assets/logo.png
-          npx capacitor-assets generate --android --iconBackgroundColor "#0a5fe0" --splashBackgroundColor "#0a5fe0"
+          npx capacitor-assets generate --android --iconBackgroundColor "#0a0a0b" --splashBackgroundColor "#0a0a0b"
       - run: npx cap sync android
       - run: ./gradlew assembleDebug --no-daemon
         working-directory: mobile/android

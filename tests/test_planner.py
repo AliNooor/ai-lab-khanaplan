@@ -105,7 +105,8 @@ def test_second_solver_finds_the_same_cost():
     pytest.importorskip("cbcbox")
     easy = replace(ALI, goal="gain")
     targets = make_targets(easy)
-    assert cbc_cost(CATALOG, easy, targets) == pytest.approx(solve_week(CATALOG, easy, targets).cost, abs=0.01)
+    # More time than usual: CBC can need 20 seconds here on a slow computer.
+    assert cbc_cost(CATALOG, easy, targets, seconds=60) == pytest.approx(solve_week(CATALOG, easy, targets).cost, abs=0.01)
 
 
 def test_rejected_dish_stays_out_of_the_new_week():

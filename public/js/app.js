@@ -49,6 +49,7 @@ function open(name) {
 async function makePlan(profile, button) {
   await working(button, 'Planning your week', async () => {
     const result = await getPlan(profile, state.adjust_kcal);
+    result.made_for = { profile, adjust_kcal: state.adjust_kcal };
     save({ profile, result, ticks: [], rejected: {} });
     open('plan');
   });
@@ -81,19 +82,25 @@ async function swap(button) {
   const old = state.result.week;
   const rejected = [...(state.rejected[key] ?? []), old[day].meals[slot].dish_id];
   await working(button, '', async () => {
+    // The profile may have changed since. The week must still follow the rules it was made for.
+    const made_for = state.result.made_for ?? { profile: state.profile, adjust_kcal: state.adjust_kcal };
     const result = await swapMeal({
-      profile: state.profile, adjust_kcal: state.adjust_kcal, week: old.map((d) => d.meals), day: Number(day), slot, rejected,
+      ...made_for, week: old.map((d) => d.meals), day: Number(day), slot, rejected: [...rejected, ...(state.profile.skip_dishes ?? [])],
     });
+    result.made_for = made_for;
     if (!result.ok) {
       const name = old[day].meals[slot].name;
-      if (confirm(`No other dish fits here without breaking a rule. Make a new week without ${name}?`)) {
+      if (await ask(`No other dish fits here without breaking a rule. Make a new week without ${name}?`, 'Make a new week')) {
         await makePlan({ ...state.profile, skip_dishes: [...new Set([...(state.profile.skip_dishes ?? []), old[day].meals[slot].dish_id])] });
       }
       return;
     }
     const changed = Object.keys(result.week[day].meals).filter((s) => result.week[day].meals[s].dish_id !== old[day].meals[s].dish_id);
     const difference = result.cost_family - state.result.cost_family;
-    save({ result, ticks: [], rejected: { ...state.rejected, [key]: rejected } });
+    // Something already bought stays ticked, unless the new meal needs more of it.
+    const cost = Object.fromEntries(state.result.shopping.map((i) => [i.id, i.cost]));
+    const ticks = result.shopping.filter((i) => state.ticks.includes(i.id) && i.cost <= cost[i.id]).map((i) => i.id);
+    save({ result, ticks, rejected: { ...state.rejected, [key]: rejected } });
     await render({ changed: changed.map((s) => `${day}-${s}`) });
     view.querySelector(`[data-day="${day}"][data-slot="${slot}"]`)?.focus({ preventScroll: true });
     const price = difference ? `${rs(Math.abs(difference))} ${difference > 0 ? 'more' : 'less'}` : 'same cost';
@@ -120,13 +127,25 @@ function showFamilyTotal() {
   document.getElementById('family-total').textContent = total ? `${rs(total)} a week for the family` : '';
 }
 
+/** Ask a yes or no question. Resolves to true for yes. */
+function ask(question, yes) {
+  const box = document.getElementById('ask');
+  box.querySelector('p').textContent = question;
+  box.querySelector('[value=yes]').textContent = yes;
+  box.returnValue = '';
+  box.showModal();
+  return new Promise((done) => {
+    box.addEventListener('close', () => done(box.returnValue === 'yes'), { once: true });
+  });
+}
+
 async function toggleDish(id) {
   if (!state.profile) return toast('Fill in your profile first.');
   const skipped = state.profile.skip_dishes ?? [];
   const off = skipped.includes(id);
-  save({ profile: { ...state.profile, skip_dishes: off ? skipped.filter((d) => d !== id) : [...skipped, id] }, result: null });
+  save({ profile: { ...state.profile, skip_dishes: off ? skipped.filter((d) => d !== id) : [...skipped, id] } });
   await render();
-  return toast(off ? 'This dish is back. Make a new plan to use it.' : 'Skipped. Make a new plan to leave it out.');
+  return toast(off ? 'This dish can be used again.' : 'Skipped. New plans will leave it out.');
 }
 
 async function share() {
@@ -196,8 +215,8 @@ async function runCheck(form, button) {
     const adjust_kcal = Math.max(-450, Math.min(450, state.adjust_kcal + answer.adjust_kcal));
     const entry = { at: Date.now(), weight: new_weight, change: answer.change_kg, meals_out, message: answer.message, rule: answer.rule };
     const profile = { ...state.profile, weight_kg: new_weight };
-    // The old plan was made for the old weight and calories, so a new one is needed.
-    save({ adjust_kcal, profile, checkins: [entry, ...state.checkins].slice(0, 26), result: answer.adjust_kcal ? null : state.result });
+    // The old plan stays until the user asks for a new one (see outOfDate in views.js).
+    save({ adjust_kcal, profile, checkins: [entry, ...state.checkins].slice(0, 26) });
     account.logCheckin({ ...entry, adjust_kcal: answer.adjust_kcal }).catch(() => {});
     await render();
     toast(answer.adjust_kcal ? `${answer.message} Make a new plan to use it.` : answer.message);
